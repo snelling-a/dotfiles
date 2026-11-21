@@ -22,16 +22,8 @@ brew "bottom"
 brew "libtiff"
 # OpenType text shaping engine
 brew "harfbuzz"
-# Versatile and fast Unicode/ASCII/ANSI graphics renderer
-brew "chafa"
-# Ruby environment tool
-brew "chruby"
 # Cross-platform make
 brew "cmake"
-# Powerful, clean, object-oriented scripting language
-brew "ruby"
-# Dependency manager for Cocoa projects
-brew "cocoapods"
 # GNU File, Shell, and Text utilities
 brew "coreutils"
 # Command-line csv viewer
@@ -44,8 +36,6 @@ brew "deno"
 brew "docker"
 # Isolated development environments using Docker
 brew "docker-compose"
-# .NET Core
-brew "dotnet"
 # Like neofetch, but much faster because written mostly in C
 brew "fastfetch"
 # Simple, fast and user-friendly alternative to find
@@ -58,8 +48,6 @@ brew "fnm"
 brew "fzf"
 # GNU awk utility
 brew "gawk"
-# GNU compiler collection
-brew "gcc"
 # GNU database manager
 brew "gdbm"
 # GitHub command-line tool
@@ -90,18 +78,8 @@ brew "jq"
 brew "kubernetes-cli"
 # Simple terminal UI for git commands
 brew "lazygit"
-# Postgres C API library
-brew "libpq"
-# General purpose TCP-IP emulator
-brew "libslirp"
-# Next-gen compiler infrastructure
-brew "llvm"
-# Next-gen compiler infrastructure
-brew "llvm@17"
 # Clone of ls with colorful output, file type icons, and more
 brew "lsd"
-# Shows thumbnails in terminal using sixel graphics
-brew "lsix"
 # Powerful, lightweight programming language
 brew "lua"
 # Tool for linting and static analysis of Lua code
@@ -126,34 +104,18 @@ brew "onefetch"
 brew "ripgrep"
 # AI coding agent, built for the terminal
 brew "opencode"
-# Development kit for the Java programming language
-brew "openjdk"
-# Development kit for the Java programming language
-brew "openjdk@17"
 # Swiss-army knife of markup format conversion
 brew "pandoc"
 # Execute binaries from Python packages in isolated environments
 brew "pipx"
-# Package compiler and linker metadata toolkit
-brew "pkgconf"
 # PDF rendering library (based on the xpdf-3.0 code base)
 brew "poppler"
-# Object-relational database system
-brew "postgresql@14"
-# Interpreted, interactive, object-oriented programming language
-brew "python@3.11"
-# Python interface to gdbm
-brew "python-gdbm@3.11"
-# Python interface to Tcl/Tk
-brew "python-tk@3.11"
 # Interpreted, interactive, object-oriented programming language
 brew "python@3.13"
 # SVG rendering tool and library
 brew "resvg"
 # CLI proxy to minimize LLM token consumption
 brew "rtk"
-# Install Ruby, JRuby, Rubinius, TruffleRuby, or mruby
-brew "ruby-install"
 # Fast and accurate code counter with complexity and COCOMO estimates
 brew "scc"
 # 7-Zip is a file archiver with a high compression ratio
@@ -166,12 +128,7 @@ brew "socat"
 brew "starship"
 # Very fast implementation of tldr in Rust
 brew "tealdeer"
-# User interface to the TELNET protocol
-brew "telnet"
-# OCR (Optical Character Recognition) engine
-brew "tesseract"
-# Terminal image and video viewer
-brew "timg"
+# User interface to the telnet"
 # Terminal multiplexer
 brew "tmux"
 # CLI tool that moves files or folder to the trash
@@ -184,12 +141,6 @@ brew "typescript"
 brew "typescript-language-server"
 # Vi 'workalike' with many additional features
 brew "vim"
-# Simple terminal image viewer written in Rust
-brew "viu"
-# Pager/text based browser
-brew "w3m"
-# Watch files and take action when they change
-brew "watchman"
 # Internet file retriever
 brew "wget"
 # JavaScript package manager
@@ -228,8 +179,6 @@ cask "1password"
 cask "1password-cli"
 # Stand alone ad blocker
 cask "adguard"
-# GPU-accelerated terminal emulator
-cask "alacritty"
 # Not so boring notch That Rocks
 cask "theboredteam/boring-notch/boring-notch"
 # Web browser focusing on privacy
@@ -289,8 +238,6 @@ cask "utm"
 cask "visual-studio-code@insiders"
 # Multimedia player
 cask "vlc"
-# GPU-accelerated cross-platform terminal emulator and multiplexer
-cask "wezterm"
 # Native desktop client for WhatsApp
 cask "whatsapp"
 # VPN client for secure internet access and private browsing
@@ -343,6 +290,5 @@ vscode "yoavbls.pretty-ts-errors"
 npm "@anthropic-ai/claude-code"
 npm "@termdraw/app"
 npm "chrome-devtools-mcp"
-npm "corepack"
 npm "defuddle"
 npm "neovim"
