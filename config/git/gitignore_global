@@ -166,3 +166,5 @@ vim_tags*
 yarn-debug.log*
 yarn-error.log*
 zsdoc/data
+
+**/.claude/settings.local.json
