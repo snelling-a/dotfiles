@@ -13,7 +13,7 @@
   branches = branch --all
   c = commit
   cl = clone --recurse-submodules
-  cleanup = "!git fetch --prune && git branch -vv | grep 'gone\\]' | grep -v '\\*' | awk '{print $1}' | xargs -r git branch -D"
+  cleanup = "!f() { git fetch --prune && for b in $(git for-each-ref --format='%(if:equals=[gone])%(upstream:track)%(then)%(refname:short)%(end)' refs/heads); do wt=$(git worktree list --porcelain | awk -v r=\"branch refs/heads/$b\" '/^worktree /{p=substr($0,10)} $0==r{print p}'); [ -n \"$wt\" ] && git worktree remove \"$wt\"; git branch -D \"$b\"; done; }; f" ; Delete gone branches and their worktrees
   co = checkout
   count = shortlog --summary --numbered
   cp = cherry-pick
