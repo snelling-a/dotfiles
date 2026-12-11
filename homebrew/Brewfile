@@ -18,10 +18,6 @@ brew "bash-completion@2"
 brew "bat"
 # Yet another cross-platform graphical process/system monitor
 brew "bottom"
-# TIFF library and utilities
-brew "libtiff"
-# OpenType text shaping engine
-brew "harfbuzz"
 # Cross-platform make
 brew "cmake"
 # GNU File, Shell, and Text utilities
@@ -30,6 +26,8 @@ brew "coreutils"
 brew "csvlens"
 # Get a file from an HTTP, HTTPS or FTP server
 brew "curl"
+# TIFF library and utilities
+brew "libtiff"
 # Secure runtime for JavaScript and TypeScript
 brew "deno"
 # Pack, ship and run any application as a lightweight container
@@ -68,6 +66,8 @@ brew "gnu-sed"
 brew "gnupg"
 # Open source programming language to build simple/reliable/efficient software
 brew "go"
+# OpenType text shaping engine
+brew "harfbuzz"
 # Kubernetes package manager
 brew "helm"
 # Tools and libraries to manipulate images in select formats
@@ -108,6 +108,10 @@ brew "opencode"
 brew "pandoc"
 # Execute binaries from Python packages in isolated environments
 brew "pipx"
+# Package compiler and linker metadata toolkit
+brew "pkgconf"
+# Fast, disk space efficient package manager
+brew "pnpm"
 # PDF rendering library (based on the xpdf-3.0 code base)
 brew "poppler"
 # Interpreted, interactive, object-oriented programming language
@@ -128,7 +132,6 @@ brew "socat"
 brew "starship"
 # Very fast implementation of tldr in Rust
 brew "tealdeer"
-# User interface to the telnet"
 # Terminal multiplexer
 brew "tmux"
 # CLI tool that moves files or folder to the trash
@@ -254,35 +257,44 @@ cask "zen"
 # Video communication and virtual meeting platform
 cask "zoom"
 vscode "anthropic.claude-code"
-vscode "anysphere.remote-containers"
-vscode "anysphere.remote-ssh"
 vscode "asvetliakov.vscode-neovim"
+vscode "betafcc.ts-reveal-types"
 vscode "bierner.markdown-mermaid"
 vscode "bpruitt-goddard.mermaid-markdown-syntax-highlighting"
+vscode "dandric.vscode-jq"
 vscode "dbaeumer.vscode-eslint"
 vscode "dnicolson.binary-plist"
 vscode "docker.docker"
 vscode "dsznajder.es7-react-js-snippets"
+vscode "dwenegar.vscode-luacheck"
 vscode "eamodio.gitlens"
 vscode "editorconfig.editorconfig"
 vscode "esbenp.prettier-vscode"
+vscode "github.remotehub"
 vscode "golf1052.base16-generator"
 vscode "graphql.vscode-graphql"
 vscode "graphql.vscode-graphql-syntax"
 vscode "jock.svg"
 vscode "johnnymorganz.stylua"
+vscode "mariusalchimavicius.json-to-ts"
 vscode "meta.relay"
 vscode "mjmlio.vscode-mjml"
 vscode "ms-azuretools.vscode-containers"
 vscode "ms-azuretools.vscode-docker"
+vscode "ms-ossdata.vscode-pgsql"
+vscode "ms-vscode-remote.remote-containers"
+vscode "ms-vscode.azure-repos"
+vscode "ms-vscode.remote-repositories"
+vscode "ms-vsliveshare.vsliveshare"
 vscode "oouo-diogo-perdigao.docthis"
+vscode "petli-full.json-to-yaml-and-more"
+vscode "planbcoding.vscode-react-refactor"
 vscode "redhat.vscode-yaml"
 vscode "ritwickdey.liveserver"
 vscode "shd101wyy.markdown-preview-enhanced"
+vscode "simonsiefke.svg-preview"
 vscode "sumneko.lua"
+vscode "tanh.hjson-formatter"
 vscode "timonwong.shellcheck"
 vscode "yoavbls.pretty-ts-errors"
-npm "@termdraw/app"
-npm "chrome-devtools-mcp"
-npm "defuddle"
 npm "neovim"
