@@ -120,6 +120,8 @@ brew "python@3.13"
 brew "resvg"
 # CLI proxy to minimize LLM token consumption
 brew "rtk"
+# Rust toolchain installer
+brew "rustup"
 # Fast and accurate code counter with complexity and COCOMO estimates
 brew "scc"
 # 7-Zip is a file archiver with a high compression ratio
@@ -130,6 +132,8 @@ brew "shellcheck"
 brew "socat"
 # Cross-shell prompt for astronauts
 brew "starship"
+# Easiest, most secure way to use WireGuard and 2FA
+brew "tailscale"
 # Very fast implementation of tldr in Rust
 brew "tealdeer"
 # Terminal multiplexer
@@ -192,8 +196,6 @@ cask "claude"
 cask "claude-code@latest"
 # AI code review CLI
 cask "coderabbit"
-# Command-line agent for Cursor
-cask "cursor-cli"
 # Universal database tool and SQL client
 cask "dbeaver-community"
 # AI-powered translator
@@ -236,6 +238,8 @@ cask "postman"
 cask "rar"
 # Control your tools with a few keystrokes
 cask "raycast"
+# Terminal multiplexer with persistent sessions
+cask "rex-app"
 # Instant messaging application focusing on security
 cask "signal"
 # Team communication and collaboration software
@@ -297,4 +301,5 @@ vscode "sumneko.lua"
 vscode "tanh.hjson-formatter"
 vscode "timonwong.shellcheck"
 vscode "yoavbls.pretty-ts-errors"
+npm "chrome-devtools-mcp"
 npm "neovim"
